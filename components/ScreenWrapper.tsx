@@ -6,7 +6,8 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 interface ScreenWrapperProps extends ScrollViewProps {
   children: React.ReactNode;
   isScrollable: boolean;
-  useTopPadding: boolean;
+  useTopPadding?: boolean;
+  useBottomPadding?: boolean;
 }
 
 const ScreenWrapper = ({
@@ -22,7 +23,7 @@ const ScreenWrapper = ({
       style={[
         {
           paddingTop: useTopPadding ? inset.top : 0,
-          paddingBottom: inset.bottom,
+          paddingBottom: useTopPadding ? inset.bottom : 0,
         },
         style,
       ]}
@@ -35,7 +36,7 @@ const ScreenWrapper = ({
       style={[
         {
           paddingTop: useTopPadding ? inset.top : 0,
-          paddingBottom: inset.bottom,
+          paddingBottom: useTopPadding ? inset.bottom : 0,
         },
         styles.container,
         style,

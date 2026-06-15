@@ -22,6 +22,9 @@ SplashScreen.preventAutoHideAsync();
 export default function RootLayout() {
   const [loaded, error] = useFonts({
     SpaceMono: require("../assets/fonts/SpaceMono-Regular.ttf"),
+    Jakata: require("../assets/fonts/PlusJakartaSans-VariableFont_wght.ttf"),
+    JakataBold: require("../assets/fonts/PlusJakartaSansExtraBold.ttf"),
+
     ...FontAwesome.font,
   });
 
@@ -49,7 +52,14 @@ function RootLayoutNav() {
       <Stack>
         <Stack.Screen name="index" options={{ headerShown: false }} />
 
-        <Stack.Screen name="(screens)/home" options={{ headerShown: false }} />
+        <Stack.Screen
+          name="(screens)/home"
+          options={{ headerShown: false, animation: "fade_from_bottom" }}
+        />
+        <Stack.Screen
+          name="(screens)/beast"
+          options={{ headerShown: false, animation: "fade_from_bottom" }}
+        />
       </Stack>
     </GestureHandlerRootView>
   );
