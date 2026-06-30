@@ -2,9 +2,9 @@
 
 A mobile NFT marketplace UI prototype built with Expo SDK 54, React Native, and Expo Router. The project focuses on a polished browsing experience with animated onboarding, collection discovery, bold artwork, and bid-oriented detail views.
 
-<p align="center">
+<!-- <p align="center">
   <img src="./assets/images/screenbeast.png" alt="NftMarketplace preview artwork" width="260" />
-</p>
+</p> -->
 
 ## Overview
 
@@ -73,11 +73,11 @@ A short walkthrough video is included in the repository:
 
 - [Watch the demo video](./assets/images/marketplace.mp4)
 
-<p align="center">
+<!-- <p align="center">
   <a href="./assets/images/marketplace.mp4">
     <img src="./assets/images/screenbeast.png" alt="Open the NftMarketplace demo video" width="260" />
   </a>
-</p>
+</p> -->
 
 ## Notes
 
