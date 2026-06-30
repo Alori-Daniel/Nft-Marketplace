@@ -203,7 +203,8 @@ const home = () => {
                 source={item.image as any}
                 style={{ height: 195, width: 174, padding: 10 }}
               >
-                <View
+                <Pressable
+                  onPress={() => router.push("/(screens)/beast")}
                   style={{
                     flex: 1,
                     justifyContent: "flex-end",
@@ -299,7 +300,7 @@ const home = () => {
                       />
                     </View>
                   </View>
-                </View>
+                </Pressable>
               </ImageBackground>
             );
           })}
